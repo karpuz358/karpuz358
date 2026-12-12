@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Skyflizz 👋
+# Hey, I'm Karpuz 👋
 
 **I make tools, fun stuff and useful stuff.**
 
